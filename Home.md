@@ -11,7 +11,7 @@ See [here](https://github.com/7LevelLabs/MA). Use for your own risk. As Is. No w
 JavaEE 7 container (Tomcat ?), RDBMS, mail server. Nothing unusual.
 
 ###API
-Soon.
+See [here.](https://github.com/7LevelLabs/MA/wiki/API)
 
 ###Team
 alex.velichko.kyiv@gmail.com
