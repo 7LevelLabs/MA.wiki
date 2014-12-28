@@ -13,6 +13,8 @@
 
 ####Update category data (name, description)
 
+####List categories for the User
+
 
 ##Expense
 
