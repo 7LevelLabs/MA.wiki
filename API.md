@@ -19,5 +19,6 @@
 ##Expense
 
 ####Create
+USD only - for now.
 
 ####Reports
