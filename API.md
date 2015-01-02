@@ -1,5 +1,18 @@
 ##User
 ####Create
+Request:
+```json{
+  "data1": "email",
+  "data2": "password"
+}```
+
+Response succesfull:
+```json{
+  "message": "",
+  "statusCode": "OK",
+  "data1": 1
+}```
+where data1 - id of the new user record.
 
 ####Update user data (name, nick)
 
