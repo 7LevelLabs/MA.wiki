@@ -9,9 +9,9 @@ Request:
 ```
 
 Response succesfull:
+
 ```json
 {
-  "headers": {},
   "body": {
     "message": "",
     "statusCode": "OK",
@@ -19,12 +19,13 @@ Response succesfull:
   },
   "statusCode": "OK"
 }```
+
 where data1 - id of the new user record.
 
 Response error, for example:
+
 ```json
 {
-  "headers": {},
   "body": {
     "message": "User already exists",
     "statusCode": "NOT_VALID_REQUEST",
