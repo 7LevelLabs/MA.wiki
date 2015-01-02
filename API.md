@@ -23,9 +23,13 @@ Response body error, for example:
 
 ```json
 {
-  "message": "User already exists",
-  "statusCode": "NOT_VALID_REQUEST",
-  "data1": 0
+  "headers": {},
+  "body": {
+    "message": "User already exists",
+    "statusCode": "NOT_VALID_REQUEST",
+    "data1": 0
+  },
+  "statusCode": "BAD_REQUEST"
 }
 ```
 
