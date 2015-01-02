@@ -11,21 +11,27 @@ Request:
 Response succesfull:
 ```json
 {
-  "message": "",
-  "statusCode": "OK",
-  "data1": 1
-}
-```
+  "headers": {},
+  "body": {
+    "message": "",
+    "statusCode": "OK",
+    "data1": 1
+  },
+  "statusCode": "OK"
+}```
 where data1 - id of the new user record.
 
 Response error, for example:
 ```json
 {
-  "message": "User already exists",
-  "statusCode": "NOT_VALID_REQUEST",
-  "data1": 0
-}
-```
+  "headers": {},
+  "body": {
+    "message": "User already exists",
+    "statusCode": "NOT_VALID_REQUEST",
+    "data1": 0
+  },
+  "statusCode": "BAD_REQUEST"
+}```
 ####Update user data (name, nick)
 
 ####Change user password
