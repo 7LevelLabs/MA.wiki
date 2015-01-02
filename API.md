@@ -18,6 +18,14 @@ Response succesfull:
 ```
 where data1 - id of the new user record.
 
+Response error, for example:
+```json
+{
+  "message": "User already exists",
+  "statusCode": "NOT_VALID_REQUEST",
+  "data1": 0
+}
+```
 ####Update user data (name, nick)
 
 ####Change user password
