@@ -8,18 +8,22 @@ Request:
 }
 ```
 
-Response body succesfull:
+Response succesfull:
 ```json
 {
-  "message": "",
-  "statusCode": "OK",
-  "data1": 1
+  "headers": {},
+  "body": {
+    "message": "",
+    "statusCode": "OK",
+    "data1": 1
+  },
+  "statusCode": "OK"
 }
 ```
 
 where data1 - id of the new user record.
 
-Response body error, for example:
+Response error, for example:
 
 ```json
 {
