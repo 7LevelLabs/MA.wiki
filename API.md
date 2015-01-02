@@ -8,25 +8,26 @@ Request:
 }
 ```
 
-Response succesfull:
-
+Response body succesfull:
 ```json
 {
-    "message": "",
-    "statusCode": "OK",
-    "data1": 1
-}```
+  "message": "",
+  "statusCode": "OK",
+  "data1": 1
+}
+```
 
 where data1 - id of the new user record.
 
-Response error, for example:
+Response body error, for example:
 
 ```json
 {
-    "message": "User already exists",
-    "statusCode": "NOT_VALID_REQUEST",
-    "data1": 0
-}```
+  "message": "User already exists",
+  "statusCode": "NOT_VALID_REQUEST",
+  "data1": 0
+}
+```
 
 ####Update user data (name, nick)
 
