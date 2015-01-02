@@ -32,6 +32,7 @@ Response error, for example:
   },
   "statusCode": "BAD_REQUEST"
 }```
+
 ####Update user data (name, nick)
 
 ####Change user password
