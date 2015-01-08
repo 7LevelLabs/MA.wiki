@@ -60,4 +60,7 @@ USD only - for now.
 ####List
 For the User & Category, Paging
 
+####Currancy rates
+System-wide, for now.
+
 ####Reports
